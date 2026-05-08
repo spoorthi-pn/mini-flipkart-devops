@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini Flipkart</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<h1>Mini Flipkart Store</h1>
+
+<div class="products">
+
+{% for product in products %}
+
+<div class="card">
+    <h2>{{ product.name }}</h2>
+    <p>₹{{ product.price }}</p>
+    <button>Add to Cart</button>
+</div>
+{% endfor %}
+
+</div>
+
+<a href="/cart">Go To Cart</a>
+
+</body>
+</html>
